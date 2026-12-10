@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-051444-82A5-RationalRecursionsWithCubeSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "The authors ask whether there is a natural family of rational recursions for which $c a_n+b_n$ is always a cube, excluding maps conjugate to $z\\mapsto z^3$. Prove that the following uniform family gives such a construction with $c=1$.\n\nFor every integer $t\\ge 0$, define\n\n$$\nF_t(z)=\\frac{z+t}{(z+t+1)^3-(z+t)}.\n$$\n\nAs a rational map of $\\mathbb{P}^1(\\mathbb{C})$, $F_t$ has degree $3$. Every pole maps to $\\infty$ and $F_t(\\infty)=0$. For every $g\\in\\operatorname{PGL}_2(\\mathbb{C})$, the map $g\\circ F_t\\circ g^{-1}$ differs from the cube map on $\\mathbb{P}^1(\\mathbb{C})$, with the cube map fixing $\\infty$.\n\nFor every positive rational $x_0$, take the orbit $x_{n+1}=F_t(x_n)$ for $n\\ge 0$. Every $x_n$ is a positive rational and its reduced fraction $x_n=a_n/b_n$ has positive coprime integers $a_n,b_n$. The rational orbit agrees with the projective orbit under the affine embedding. For every $n\\ge 1$ the reduced pair satisfies\n\n$$\na_n+b_n=\\bigl(a_{n-1}+(t+1)b_{n-1}\\bigr)^3.\n$$",
+          "title": "Matijasevick–Rodríguez–Salazar’s question on rational recursions with cube sums",
+          "value": "The family gives an exact integer cube identity for actual reduced rational iterates using one $c$ for every map and start. It realizes this arithmetic property beyond the Möbius conjugacy class of the cube map."
+        },
+        "zh": {
+          "statement": "作者问，是否存在一族自然的有理递推，使 $c a_n+b_n$ 恒为立方数，同时排除与 $z\\mapsto z^3$ 共轭的映射。证明以下统一构造在 $c=1$ 时满足这一要求。\n\n对每个非负整数 $t$，定义\n\n$$\nF_t(z)=\\frac{z+t}{(z+t+1)^3-(z+t)}.\n$$\n\n$F_t$ 作为 $\\mathbb{P}^1(\\mathbb{C})$ 上的有理映射，次数为 $3$。它将每个极点映到 $\\infty$，且 $F_t(\\infty)=0$。对每个 $g\\in\\operatorname{PGL}_2(\\mathbb{C})$，$g\\circ F_t\\circ g^{-1}$ 与复射影直线上的立方映射不同，其中立方映射固定 $\\infty$。\n\n从任意正有理数 $x_0$ 出发，对 $n\\ge 0$ 迭代 $x_{n+1}=F_t(x_n)$。每项 $x_n$ 都是正有理数，其最简分数 $x_n=a_n/b_n$ 的分子 $a_n$ 与分母 $b_n$ 为互素正整数。在仿射嵌入下，有理数轨道与射影轨道一致。对每个 $n\\ge 1$，最简分数的分子和分母满足\n\n$$\na_n+b_n=\\bigl(a_{n-1}+(t+1)b_{n-1}\\bigr)^3.\n$$",
+          "title": "Matijasevick、Rodríguez 与 Salazar 关于最简分数分子分母和为立方数的有理递推问题",
+          "value": "这族递推对所有映射和初值采用同一个 $c$，在有理数轨道的最简分数上给出精确的整数立方恒等式，展示了立方映射的 Möbius 共轭类以外也能出现这种算术性质。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mateo Matijasevick",
+          "Santiago Rodríguez",
+          "Gregorio Salazar"
+        ],
+        "locator": "arXiv:2610.00765v1, p. 7, Section 7, question (2)",
+        "path": "README.md",
+        "prior_credit": "Matijasevick, Rodríguez and Salazar pose the question in the cited preprint. TrureTuring’s CubeRecursionFamily.result proves the displayed family under the stated interpretation, including the exact cube identity and nonconjugacy over the full complex projective line.",
+        "revision": "789e5f80f3b96dd8a1853944ddd4c3c8e975f801",
+        "sha256": "2f810fedacd30c59d004c885f88794934af40fdfe3e267ce8a5c71999d9bc15d"
+      },
+      "state": "preparing",
+      "target_digest": "ca73b7b5e8c441dae53001ac900bb9717ba1b2f01fecf2eef9c0c215ee457e5a"
+    }
+  }
 }
