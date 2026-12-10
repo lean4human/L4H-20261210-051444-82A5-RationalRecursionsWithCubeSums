@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The natural parameter t = 0 is allowed. Affine poles and the point at infinity are handled by the separate projective chart obligations.",
+      "clause": "uniform-autonomous-family",
+      "conclusion": "The fixed formula specifies a constructive witness family for the existential source question under that interpretation. The exact sum identity certifies the common constant.",
+      "definitions": "The complex rational function uses u = X + t and denominator (u + 1)^3 - u. The rational step in Target lines 25–26 specializes the very same formula over the rationals.",
+      "dependencies": "Target lines 6–9 and 25–29 give the rational function and iterated step. The remaining target clauses verify degree, arithmetic and conjugacy properties of this definition.",
+      "hypotheses": "The source leaves “natural” undefined. The frozen interpretation uses nonnegative integer parameters, a fixed degree, autonomous iteration over the rationals and a single constant c = 1.",
+      "nonvacuity": "The archive records t = 0 and x₀ = 1, giving 1/7 after one step. This is an admissible example of the defined rational step.",
+      "quantifiers": "One rational formula is defined for every nonnegative integer t, including zero. The parameter is chosen before the starting value and iteration index.",
+      "scope_and_credit": "The preprint authors pose Section 7(2). The displayed formula and the explicit interpretation of “natural” come from the fixed TrureTuring construction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The input infinity is distinguished from finite poles. Lean uses the infinity branch at a zero denominator and avoids a totalized finite division there.",
+      "clause": "degree-and-projective-chart",
+      "conclusion": "The reduced degree equals three. The projective map sends infinity to zero and sends every finite pole to infinity, with the stated rational formula at each nonpole.",
+      "definitions": "The degree is the maximum of the degrees of the reduced RatFunc numerator and denominator. The map on OnePoint ℂ uses infinity at poles and finite RatFunc evaluation elsewhere.",
+      "dependencies": "This clause refers to the RatFunc defined in Target lines 6–9 and the projective point function in lines 11–15. Both are related explicitly in the proposition.",
+      "hypotheses": "The only family parameter condition is t being a natural number. The chart separates a zero of the reduced denominator from the finite evaluation case.",
+      "nonvacuity": "The point at infinity exists in OnePoint ℂ, and the reduced denominator of the archived formula is a cubic over ℂ. Both are relevant to the specified chart.",
+      "quantifiers": "For each t, the degree is asserted once, the infinity image is explicit, and the chart agreement is asserted for every finite complex z.",
+      "scope_and_credit": "Degree and chart agreement are obligations for the explicit witness. The archive attributes the matching map semantics to the fixed TrureTuring projective development.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The point quantifier includes infinity and poles. The power map has a specified value at infinity, so the comparison has meaning at every point.",
+      "clause": "complex-projective-nonconjugacy",
+      "conclusion": "For each g, composing its action with the family map and the action of g inverse gives a map that differs from the cube map somewhere on the projective line.",
+      "definitions": "The transport through OnePoint.equivProjectivization gives the projective action. The comparison map sends finite z to z cubed and fixes infinity.",
+      "dependencies": "Target lines 11–23 define the family action, the power map and the transported group action used by the quantified expression in lines 39–41.",
+      "hypotheses": "The quantifier ranges over the full complex projective group. It imposes neither a restriction to affine transformations nor a restriction to rational coefficients.",
+      "nonvacuity": "The identity projective transformation belongs to the group. The archive records a two-point zero fibre for the family, whereas the cube map has no two-point fibre.",
+      "quantifiers": "The claim quantifies over every g in PGL(2, ℂ) and negates agreement for all points p on the full complex projective line.",
+      "scope_and_credit": "Excluding conjugates of the cube map is part of Section 7(2). The fixed witness establishes the exclusion over the full complex projective line.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the orbit is the chosen positive start. The positivity assumption excludes zero and negative starts from the asserted rational orbit properties.",
+      "clause": "positive-canonical-reduced-orbit",
+      "conclusion": "Each orbit term, numerator and denominator is positive, the numerator and denominator are coprime, and their quotient reconstructs the term.",
+      "definitions": "The orbit is the n-fold iterate of cubeRecursionStep. Rat.num and Rat.den give the canonical numerator and denominator, with natAbs used for natural coprimality.",
+      "dependencies": "Target lines 25–29 fix the step and iterate. Canonical reduction is stated on Rat.num and Rat.den, so an arbitrary unreduced representative cannot satisfy the clause in their place.",
+      "hypotheses": "The start is required to be positive. Problem 1.1 uses positive integer starts, and each such start lies in the positive rational domain of the frozen target.",
+      "nonvacuity": "The positive rational start 1 is admissible for every nonnegative parameter. The frozen statement includes its term at index zero as well as all later terms.",
+      "quantifiers": "For each t and each positive rational start x, the positivity, reducedness and reconstruction conclusions hold at every natural index n, starting at zero.",
+      "scope_and_credit": "Problem 1.1 supplies the reduced positive pair convention. Extension to all positive rational starts belongs to the explicit TrureTuring solution.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 1 the right-hand side uses the initial pair. The target asserts positivity and reduction at n = 0 and reserves the cube identity for n ≥ 1.",
+      "clause": "exact-integer-cube-identity",
+      "conclusion": "The reduced numerator plus denominator at n equals the cube of the previous numerator plus (t + 1) times the previous denominator. This gives c = 1 uniformly.",
+      "definitions": "Both sides are integer expressions in canonical rational numerators and denominators. The previous index is n minus one and the coefficient on its denominator is t plus one.",
+      "dependencies": "The identity uses the same canonical Rat.num and Rat.den as the reduced-orbit clause. Target lines 48–51 cast the denominator and parameter into the integer calculation.",
+      "hypotheses": "The inherited positive integer starts and n ≥ 2 are included. The explicit target allows positive rational starts and needs n ≥ 1 to refer to the previous iterate.",
+      "nonvacuity": "The archived t = 0, x₀ = 1 example has first iterate 1/7 and sum 8, which illustrates the first admissible index and the exact integer cube.",
+      "quantifiers": "For each nonnegative parameter, each positive rational start and each natural n with n ≥ 1, a single exact identity holds at that index.",
+      "scope_and_credit": "The question asks about c aₙ + bₙ being an integer cube. The exact previous-term expression and the choice c = 1 belong to the fixed TrureTuring witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 0 this relates the embedded start to the embedded first iterate. The projective map itself is separately defined on poles and infinity.",
+      "clause": "affine-orbit-compatibility",
+      "conclusion": "Applying the projective map to the embedded nth rational iterate gives the embedded next iterate, so the rational recurrence is the orbit of the same projective map.",
+      "definitions": "The affine embedding first casts a rational to ℂ and then includes it as a finite point of OnePoint ℂ. Both sides use the orbit fixed in Target lines 25–29.",
+      "dependencies": "Target lines 11–15 give projective evaluation and lines 25–29 give rational iteration. The final equality relates these two definitions through the canonical affine inclusion.",
+      "hypotheses": "The clause uses the same positive starting value as the rational orbit. The positivity of all iterates gives the positive inputs in the archived rational-to-projective bridge.",
+      "nonvacuity": "For t = 0 and x₀ = 1, the archive supplies a positive finite first value. This gives an instance of the compatibility condition at the initial step.",
+      "quantifiers": "For every nonnegative parameter and every positive rational start, agreement holds at each step from n to n + 1 for every natural n.",
+      "scope_and_credit": "This bridge belongs to the explicit witness and connects the arithmetic and dynamical clauses. The original question gives no separate chart formula.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "abbd7b0fc4075efbc8a65f9b45976447e891c8efc7dedfa513d7ca982cf9d74e",
+  "repository": "lean4human/L4H-20261210-051444-82A5-RationalRecursionsWithCubeSums",
+  "reviewer_operation": "site-review-Q-K19SV-Hyfa6vSOlm1ui8ZzqWp_0O7n94gIUr2F_PM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The six clauses cover the full displayed affirmative witness for arXiv:2610.00765v1, Section 7(2). The uniform degree-three formula and fixed c = 1 make the existential family explicit. The affine chart and orbit equality identify the rational recursion with the projective map used for the conjugacy exclusion. The positive canonical reduced pairs and the exact cube identity imply the property for the positive integer starts and n ≥ 2 of Problem 1.1. The preprint leaves “natural” undefined, and the frozen assumptions give an explicit interpretation with positive rational starts and an identity already from n = 1. The Section 7(1) distribution and Section 7(3) generalization prompts have their own source coordinates and obligations.",
+  "source_digest": "2f810fedacd30c59d004c885f88794934af40fdfe3e267ce8a5c71999d9bc15d",
+  "target_id": "proposition"
+}

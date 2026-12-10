@@ -24,6 +24,30 @@
           "value": "这族递推对所有映射和初值采用同一个 $c$，在有理数轨道的最简分数上给出精确的整数立方恒等式，展示了立方映射的 Möbius 共轭类以外也能出现这种算术性质。"
         }
       },
+      "review": {
+        "boundary_cases": "The target includes t = 0 and orbit index zero, starts the cube identity at index one, sends finite poles to infinity, and sends the input infinity to zero. The comparison cube map fixes infinity.",
+        "correspondence": {
+          "conclusion": "The displayed maps have degree three and the prescribed affine and projective behavior, including nonconjugacy for all complex projective changes of coordinates. Every positive rational orbit yields the stated exact integer cube identity from index one.",
+          "correspondence": "The rational step and complex RatFunc have the same displayed formula. The Lean conjunctions give the degree, chart evaluation, full projective nonconjugacy, intrinsic positive reduced pairs, exact cube equality and affine orbit compatibility.",
+          "definitions": "The frozen statement interprets “natural” by a uniform autonomous rational formula of fixed degree, with nonnegative integer parameters. It uses canonical reduced rationals and the complex projective line for conjugacy.",
+          "hypotheses": "Every nonnegative integer parameter is allowed. The arithmetic clauses apply to every positive rational start, including every positive integer start. A single constant c = 1 is fixed throughout.",
+          "reviewer": "site-review-Q-K19SV-Hyfa6vSOlm1ui8ZzqWp_0O7n94gIUr2F_PM",
+          "scope": "This target proves an affirmative explicit construction under the stated interpretation of the undefined term “natural”. Its arithmetic range includes the source convention. Sections 7(1) and 7(3) have distinct targets.",
+          "source_statement": "arXiv:2610.00765v1, printed and PDF page 7, Section 7(2), asks for a natural family of rational recursions with a cube sum outside the conjugacy class of z ↦ z³. Page 1, Problem 1.1, supplies the reduced-pair convention and the original index range."
+        },
+        "dependencies": "The source convention comes from Problem 1.1. The frozen Lean file imports Mathlib and defines its own maps and iterates. The separately pinned proof cites an upstream result with the matching orbit, map and conjugacy properties.",
+        "domains": "Parameters and indices are natural numbers including zero. Positive starts are rational, canonical numerators are integers, denominators are positive natural numbers, and the dynamical comparison is over OnePoint ℂ and PGL(2, ℂ).",
+        "evidence": {
+          "audit_sha256": "885c7b9b53fb6f71e31ab1e8d498c0b4c23d598b573f23fd82312700b73503a4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "abbd7b0fc4075efbc8a65f9b45976447e891c8efc7dedfa513d7ca982cf9d74e"
+        },
+        "nonvacuity": "The archived example t = 0 and x₀ = 1 yields 1/7 and a reduced-pair sum of 8 at index one. Both the positive starting domain and the natural parameters have admissible instances.",
+        "preparer": "site-publication-789e5f80f3b96dd8a1853944ddd4c3c8e975f801",
+        "reviewer": "site-review-Q-K19SV-Hyfa6vSOlm1ui8ZzqWp_0O7n94gIUr2F_PM",
+        "source_sha256": "2f810fedacd30c59d004c885f88794934af40fdfe3e267ce8a5c71999d9bc15d",
+        "target_digest": "ca73b7b5e8c441dae53001ac900bb9717ba1b2f01fecf2eef9c0c215ee457e5a"
+      },
       "source": {
         "authors": [
           "Mateo Matijasevick",
@@ -36,7 +60,7 @@
         "revision": "789e5f80f3b96dd8a1853944ddd4c3c8e975f801",
         "sha256": "2f810fedacd30c59d004c885f88794934af40fdfe3e267ce8a5c71999d9bc15d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ca73b7b5e8c441dae53001ac900bb9717ba1b2f01fecf2eef9c0c215ee457e5a"
     }
   }
